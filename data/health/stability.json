@@ -2,12 +2,6 @@
   "slug": "stability",
   "entries": [
     {
-      "timestamp": "2026-08-31T12:12:58.347Z",
-      "httpStatus": 200,
-      "responseTimeMs": 71,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-01T10:49:15.290Z",
       "httpStatus": 200,
       "responseTimeMs": 187,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-28T14:46:50.666Z",
       "httpStatus": 200,
       "responseTimeMs": 54,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-29T14:47:23.630Z",
+      "httpStatus": 200,
+      "responseTimeMs": 51,
       "reachable": true
     }
   ]
