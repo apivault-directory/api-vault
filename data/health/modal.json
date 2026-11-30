@@ -2,12 +2,6 @@
   "slug": "modal",
   "entries": [
     {
-      "timestamp": "2026-09-01T10:49:16.095Z",
-      "httpStatus": 200,
-      "responseTimeMs": 205,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-02T10:13:59.034Z",
       "httpStatus": 200,
       "responseTimeMs": 98,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-29T14:47:24.365Z",
       "httpStatus": 200,
       "responseTimeMs": 134,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-30T17:51:28.378Z",
+      "httpStatus": 200,
+      "responseTimeMs": 337,
       "reachable": true
     }
   ]

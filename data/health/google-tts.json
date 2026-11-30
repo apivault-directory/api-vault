@@ -2,12 +2,6 @@
   "slug": "google-tts",
   "entries": [
     {
-      "timestamp": "2026-09-01T10:50:33.013Z",
-      "httpStatus": 200,
-      "responseTimeMs": 300,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-02T10:15:15.335Z",
       "httpStatus": 200,
       "responseTimeMs": 160,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-29T14:47:58.055Z",
       "httpStatus": 200,
       "responseTimeMs": 195,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-30T17:52:02.861Z",
+      "httpStatus": 200,
+      "responseTimeMs": 140,
       "reachable": true
     }
   ]

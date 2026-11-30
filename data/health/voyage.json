@@ -2,12 +2,6 @@
   "slug": "voyage",
   "entries": [
     {
-      "timestamp": "2026-09-01T10:49:11.532Z",
-      "httpStatus": 200,
-      "responseTimeMs": 997,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-02T10:13:55.356Z",
       "httpStatus": 200,
       "responseTimeMs": 377,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-29T14:47:20.270Z",
       "httpStatus": 200,
       "responseTimeMs": 267,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-30T17:51:23.069Z",
+      "httpStatus": 200,
+      "responseTimeMs": 883,
       "reachable": true
     }
   ]

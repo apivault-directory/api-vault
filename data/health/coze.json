@@ -2,12 +2,6 @@
   "slug": "coze",
   "entries": [
     {
-      "timestamp": "2026-09-01T10:51:07.974Z",
-      "httpStatus": 200,
-      "responseTimeMs": 971,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-02T10:16:30.598Z",
       "httpStatus": 200,
       "responseTimeMs": 915,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-29T14:48:36.533Z",
       "httpStatus": 200,
       "responseTimeMs": 610,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-30T17:52:34.932Z",
+      "httpStatus": 200,
+      "responseTimeMs": 705,
       "reachable": true
     }
   ]

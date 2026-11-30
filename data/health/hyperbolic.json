@@ -2,12 +2,6 @@
   "slug": "hyperbolic",
   "entries": [
     {
-      "timestamp": "2026-09-01T10:50:56.684Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1064,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-02T10:16:16.405Z",
       "httpStatus": 200,
       "responseTimeMs": 614,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-29T14:48:24.443Z",
       "httpStatus": 200,
       "responseTimeMs": 506,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-11-30T17:52:23.810Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1012,
       "reachable": true
     }
   ]
