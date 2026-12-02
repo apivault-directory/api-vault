@@ -2,12 +2,6 @@
   "slug": "lumaai",
   "entries": [
     {
-      "timestamp": "2026-09-02T10:14:27.958Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1034,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-03T10:26:34.784Z",
       "httpStatus": 200,
       "responseTimeMs": 290,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-30T17:51:54.444Z",
       "httpStatus": 200,
       "responseTimeMs": 251,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-02T00:45:34.110Z",
+      "httpStatus": 200,
+      "responseTimeMs": 607,
       "reachable": true
     }
   ]

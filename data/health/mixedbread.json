@@ -2,12 +2,6 @@
   "slug": "mixedbread",
   "entries": [
     {
-      "timestamp": "2026-09-02T10:15:12.992Z",
-      "httpStatus": 200,
-      "responseTimeMs": 555,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-03T10:27:21.905Z",
       "httpStatus": 200,
       "responseTimeMs": 1107,
@@ -539,6 +533,12 @@
       "timestamp": "2026-11-30T17:52:00.219Z",
       "httpStatus": 200,
       "responseTimeMs": 650,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-02T00:45:40.050Z",
+      "httpStatus": 200,
+      "responseTimeMs": 666,
       "reachable": true
     }
   ]
