@@ -2,12 +2,6 @@
   "slug": "writer",
   "entries": [
     {
-      "timestamp": "2026-09-03T10:27:23.162Z",
-      "httpStatus": 200,
-      "responseTimeMs": 656,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-04T10:17:09.968Z",
       "httpStatus": 200,
       "responseTimeMs": 824,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-02T00:45:41.266Z",
       "httpStatus": 200,
       "responseTimeMs": 614,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-03T05:56:48.121Z",
+      "httpStatus": 200,
+      "responseTimeMs": 311,
       "reachable": true
     }
   ]

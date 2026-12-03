@@ -2,12 +2,6 @@
   "slug": "360gpt",
   "entries": [
     {
-      "timestamp": "2026-09-03T10:28:04.637Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1169,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-04T10:18:28.615Z",
       "httpStatus": 200,
       "responseTimeMs": 1227,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-02T00:46:23.510Z",
       "httpStatus": 200,
       "responseTimeMs": 1295,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-03T05:57:34.819Z",
+      "httpStatus": 200,
+      "responseTimeMs": 3537,
       "reachable": true
     }
   ]
