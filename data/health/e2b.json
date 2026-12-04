@@ -2,12 +2,6 @@
   "slug": "e2b",
   "entries": [
     {
-      "timestamp": "2026-09-04T10:18:32.250Z",
-      "httpStatus": 200,
-      "responseTimeMs": 998,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-05T09:43:27.226Z",
       "httpStatus": 200,
       "responseTimeMs": 763,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-03T05:57:38.198Z",
       "httpStatus": 200,
       "responseTimeMs": 186,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-04T06:37:23.758Z",
+      "httpStatus": 200,
+      "responseTimeMs": 218,
       "reachable": true
     }
   ]
