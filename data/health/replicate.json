@@ -2,12 +2,6 @@
   "slug": "replicate",
   "entries": [
     {
-      "timestamp": "2026-09-05T09:41:17.260Z",
-      "httpStatus": 200,
-      "responseTimeMs": 441,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-06T09:56:28.278Z",
       "httpStatus": 200,
       "responseTimeMs": 607,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-04T06:35:51.115Z",
       "httpStatus": 200,
       "responseTimeMs": 162,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-05T14:56:10.559Z",
+      "httpStatus": 200,
+      "responseTimeMs": 333,
       "reachable": true
     }
   ]
