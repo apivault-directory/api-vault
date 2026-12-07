@@ -2,12 +2,6 @@
   "slug": "deepseek",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:05:26.195Z",
-      "httpStatus": 200,
-      "responseTimeMs": 660,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:19:08.203Z",
       "httpStatus": 200,
       "responseTimeMs": 655,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:54:34.576Z",
       "httpStatus": 200,
       "responseTimeMs": 504,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:56:21.332Z",
+      "httpStatus": 200,
+      "responseTimeMs": 334,
       "reachable": true
     }
   ]

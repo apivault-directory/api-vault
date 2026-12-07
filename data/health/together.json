@@ -2,12 +2,6 @@
   "slug": "together",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:05:30.456Z",
-      "httpStatus": 200,
-      "responseTimeMs": 405,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:19:12.218Z",
       "httpStatus": 200,
       "responseTimeMs": 412,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:54:36.418Z",
       "httpStatus": 200,
       "responseTimeMs": 498,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:56:23.492Z",
+      "httpStatus": 200,
+      "responseTimeMs": 752,
       "reachable": true
     }
   ]

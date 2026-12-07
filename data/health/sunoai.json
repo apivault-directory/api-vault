@@ -2,12 +2,6 @@
   "slug": "sunoai",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:07:06.491Z",
-      "httpStatus": 200,
-      "responseTimeMs": 286,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:20:39.192Z",
       "httpStatus": 200,
       "responseTimeMs": 255,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:55:23.529Z",
       "httpStatus": 200,
       "responseTimeMs": 106,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:57:06.978Z",
+      "httpStatus": 200,
+      "responseTimeMs": 94,
       "reachable": true
     }
   ]

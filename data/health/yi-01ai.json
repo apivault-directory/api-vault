@@ -2,12 +2,6 @@
   "slug": "yi-01ai",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:07:32.656Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1381,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:21:06.993Z",
       "httpStatus": 200,
       "responseTimeMs": 1445,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:56:01.831Z",
       "httpStatus": 200,
       "responseTimeMs": 1286,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:57:39.470Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1228,
       "reachable": true
     }
   ]

@@ -2,12 +2,6 @@
   "slug": "fireworks",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:05:35.899Z",
-      "httpStatus": 200,
-      "responseTimeMs": 210,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:19:18.342Z",
       "httpStatus": 200,
       "responseTimeMs": 277,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:54:42.109Z",
       "httpStatus": 200,
       "responseTimeMs": 152,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:56:29.212Z",
+      "httpStatus": 200,
+      "responseTimeMs": 120,
       "reachable": true
     }
   ]

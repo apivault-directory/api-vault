@@ -2,12 +2,6 @@
   "slug": "modelscope",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:07:36.897Z",
-      "httpStatus": 200,
-      "responseTimeMs": 2071,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:21:12.971Z",
       "httpStatus": 200,
       "responseTimeMs": 1601,
@@ -540,6 +534,12 @@
       "httpStatus": 200,
       "responseTimeMs": 4095,
       "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:58:22.589Z",
+      "httpStatus": null,
+      "responseTimeMs": 20001,
+      "reachable": false
     }
   ]
 }

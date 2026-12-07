@@ -2,12 +2,6 @@
   "slug": "jina",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:05:35.088Z",
-      "httpStatus": 200,
-      "responseTimeMs": 48,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:19:17.464Z",
       "httpStatus": 200,
       "responseTimeMs": 137,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:54:41.356Z",
       "httpStatus": 200,
       "responseTimeMs": 74,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:56:28.492Z",
+      "httpStatus": 200,
+      "responseTimeMs": 89,
       "reachable": true
     }
   ]

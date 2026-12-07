@@ -2,12 +2,6 @@
   "slug": "minimax",
   "entries": [
     {
-      "timestamp": "2026-09-07T11:07:11.357Z",
-      "httpStatus": 200,
-      "responseTimeMs": 3547,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-08T10:20:44.458Z",
       "httpStatus": 200,
       "responseTimeMs": 3807,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-06T14:55:29.007Z",
       "httpStatus": 307,
       "responseTimeMs": 4021,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-07T17:57:11.031Z",
+      "httpStatus": 307,
+      "responseTimeMs": 2744,
       "reachable": true
     }
   ]
