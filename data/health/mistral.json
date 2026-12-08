@@ -2,12 +2,6 @@
   "slug": "mistral",
   "entries": [
     {
-      "timestamp": "2026-09-08T10:19:14.794Z",
-      "httpStatus": 200,
-      "responseTimeMs": 340,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-09T10:26:45.272Z",
       "httpStatus": 200,
       "responseTimeMs": 247,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-07T17:56:25.979Z",
       "httpStatus": 200,
       "responseTimeMs": 149,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-08T17:28:52.536Z",
+      "httpStatus": 200,
+      "responseTimeMs": 157,
       "reachable": true
     }
   ]

@@ -2,12 +2,6 @@
   "slug": "lepton",
   "entries": [
     {
-      "timestamp": "2026-09-08T10:19:53.599Z",
-      "httpStatus": null,
-      "responseTimeMs": 126,
-      "reachable": false
-    },
-    {
       "timestamp": "2026-09-09T10:27:30.126Z",
       "httpStatus": null,
       "responseTimeMs": 157,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-07T17:57:02.160Z",
       "httpStatus": null,
       "responseTimeMs": 100,
+      "reachable": false
+    },
+    {
+      "timestamp": "2026-12-08T17:29:35.937Z",
+      "httpStatus": null,
+      "responseTimeMs": 172,
       "reachable": false
     }
   ]
