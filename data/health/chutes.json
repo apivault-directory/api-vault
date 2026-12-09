@@ -2,12 +2,6 @@
   "slug": "chutes",
   "entries": [
     {
-      "timestamp": "2026-09-09T10:28:41.680Z",
-      "httpStatus": 200,
-      "responseTimeMs": 212,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-10T10:19:25.261Z",
       "httpStatus": 200,
       "responseTimeMs": 168,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-08T17:30:08.824Z",
       "httpStatus": 200,
       "responseTimeMs": 290,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-09T19:45:09.427Z",
+      "httpStatus": 200,
+      "responseTimeMs": 232,
       "reachable": true
     }
   ]

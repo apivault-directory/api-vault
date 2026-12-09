@@ -2,12 +2,6 @@
   "slug": "fal",
   "entries": [
     {
-      "timestamp": "2026-09-09T10:26:41.885Z",
-      "httpStatus": 200,
-      "responseTimeMs": 5254,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-10T10:17:27.194Z",
       "httpStatus": 200,
       "responseTimeMs": 2473,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-08T17:28:45.579Z",
       "httpStatus": 200,
       "responseTimeMs": 184,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-09T19:43:55.682Z",
+      "httpStatus": 200,
+      "responseTimeMs": 262,
       "reachable": true
     }
   ]

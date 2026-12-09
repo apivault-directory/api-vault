@@ -2,12 +2,6 @@
   "slug": "ai21",
   "entries": [
     {
-      "timestamp": "2026-09-09T10:27:00.884Z",
-      "httpStatus": 200,
-      "responseTimeMs": 191,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-10T10:17:44.519Z",
       "httpStatus": 200,
       "responseTimeMs": 256,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-08T17:29:08.186Z",
       "httpStatus": 200,
       "responseTimeMs": 409,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-09T19:44:15.170Z",
+      "httpStatus": 200,
+      "responseTimeMs": 550,
       "reachable": true
     }
   ]

@@ -2,12 +2,6 @@
   "slug": "tiangong",
   "entries": [
     {
-      "timestamp": "2026-09-09T10:28:43.927Z",
-      "httpStatus": null,
-      "responseTimeMs": 297,
-      "reachable": false
-    },
-    {
       "timestamp": "2026-09-10T10:19:27.818Z",
       "httpStatus": null,
       "responseTimeMs": 532,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-08T17:30:11.620Z",
       "httpStatus": null,
       "responseTimeMs": 585,
+      "reachable": false
+    },
+    {
+      "timestamp": "2026-12-09T19:45:12.304Z",
+      "httpStatus": null,
+      "responseTimeMs": 540,
       "reachable": false
     }
   ]
