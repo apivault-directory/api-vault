@@ -2,12 +2,6 @@
   "slug": "deepgram",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:17:28.761Z",
-      "httpStatus": 200,
-      "responseTimeMs": 176,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:16:31.461Z",
       "httpStatus": 200,
       "responseTimeMs": 269,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:43:57.796Z",
       "httpStatus": 200,
       "responseTimeMs": 562,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:39:36.087Z",
+      "httpStatus": 200,
+      "responseTimeMs": 931,
       "reachable": true
     }
   ]

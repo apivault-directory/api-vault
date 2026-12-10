@@ -2,12 +2,6 @@
   "slug": "viktor",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:19:41.071Z",
-      "httpStatus": 200,
-      "responseTimeMs": 363,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:19:20.692Z",
       "httpStatus": 200,
       "responseTimeMs": 389,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:45:28.778Z",
       "httpStatus": 200,
       "responseTimeMs": 848,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:41:05.327Z",
+      "httpStatus": 200,
+      "responseTimeMs": 398,
       "reachable": true
     }
   ]

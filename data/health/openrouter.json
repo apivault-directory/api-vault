@@ -2,12 +2,6 @@
   "slug": "openrouter",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:17:23.043Z",
-      "httpStatus": 200,
-      "responseTimeMs": 98,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:16:24.063Z",
       "httpStatus": 200,
       "responseTimeMs": 74,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:43:53.792Z",
       "httpStatus": 200,
       "responseTimeMs": 90,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:39:31.831Z",
+      "httpStatus": 200,
+      "responseTimeMs": 94,
       "reachable": true
     }
   ]

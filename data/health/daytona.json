@@ -2,12 +2,6 @@
   "slug": "daytona",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:19:44.433Z",
-      "httpStatus": 200,
-      "responseTimeMs": 96,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:19:23.454Z",
       "httpStatus": 200,
       "responseTimeMs": 430,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:45:31.090Z",
       "httpStatus": 200,
       "responseTimeMs": 65,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:41:07.743Z",
+      "httpStatus": 200,
+      "responseTimeMs": 89,
       "reachable": true
     }
   ]

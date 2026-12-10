@@ -2,12 +2,6 @@
   "slug": "lambda",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:18:53.926Z",
-      "httpStatus": 200,
-      "responseTimeMs": 255,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:17:57.643Z",
       "httpStatus": 200,
       "responseTimeMs": 266,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:44:40.495Z",
       "httpStatus": 200,
       "responseTimeMs": 195,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:40:19.018Z",
+      "httpStatus": 200,
+      "responseTimeMs": 246,
       "reachable": true
     }
   ]

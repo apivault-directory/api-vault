@@ -2,12 +2,6 @@
   "slug": "sensenova",
   "entries": [
     {
-      "timestamp": "2026-09-10T10:19:32.769Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1406,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-11T10:19:12.257Z",
       "httpStatus": 200,
       "responseTimeMs": 3030,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-09T19:45:18.741Z",
       "httpStatus": 200,
       "responseTimeMs": 1791,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-10T21:40:56.013Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1754,
       "reachable": true
     }
   ]
