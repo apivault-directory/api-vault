@@ -2,12 +2,6 @@
   "slug": "nvidia-nim",
   "entries": [
     {
-      "timestamp": "2026-09-11T10:16:48.339Z",
-      "httpStatus": 200,
-      "responseTimeMs": 104,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-12T09:50:36.014Z",
       "httpStatus": 200,
       "responseTimeMs": 964,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-10T21:39:54.404Z",
       "httpStatus": 200,
       "responseTimeMs": 161,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-11T22:41:20.271Z",
+      "httpStatus": 200,
+      "responseTimeMs": 196,
       "reachable": true
     }
   ]
