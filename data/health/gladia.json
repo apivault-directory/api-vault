@@ -2,12 +2,6 @@
   "slug": "gladia",
   "entries": [
     {
-      "timestamp": "2026-09-13T10:50:16.306Z",
-      "httpStatus": 200,
-      "responseTimeMs": 490,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-14T11:18:06.591Z",
       "httpStatus": 200,
       "responseTimeMs": 564,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-12T21:19:10.402Z",
       "httpStatus": 200,
       "responseTimeMs": 772,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-13T20:39:15.925Z",
+      "httpStatus": 200,
+      "responseTimeMs": 576,
       "reachable": true
     }
   ]

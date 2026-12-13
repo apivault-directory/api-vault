@@ -2,12 +2,6 @@
   "slug": "leonardo",
   "entries": [
     {
-      "timestamp": "2026-09-13T10:49:46.052Z",
-      "httpStatus": 200,
-      "responseTimeMs": 570,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-14T11:17:37.221Z",
       "httpStatus": 200,
       "responseTimeMs": 377,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-12T21:18:38.374Z",
       "httpStatus": 200,
       "responseTimeMs": 419,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-13T20:38:48.695Z",
+      "httpStatus": 200,
+      "responseTimeMs": 912,
       "reachable": true
     }
   ]
