@@ -2,12 +2,6 @@
   "slug": "stepfun",
   "entries": [
     {
-      "timestamp": "2026-09-14T11:19:05.786Z",
-      "httpStatus": 200,
-      "responseTimeMs": 2803,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-15T10:45:01.583Z",
       "httpStatus": 200,
       "responseTimeMs": 1362,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-13T20:39:29.050Z",
       "httpStatus": 200,
       "responseTimeMs": 1003,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-14T23:58:00.326Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1271,
       "reachable": true
     }
   ]
