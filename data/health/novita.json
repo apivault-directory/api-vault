@@ -2,12 +2,6 @@
   "slug": "novita",
   "entries": [
     {
-      "timestamp": "2026-09-15T10:43:43.393Z",
-      "httpStatus": 200,
-      "responseTimeMs": 443,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-16T10:31:45.030Z",
       "httpStatus": 200,
       "responseTimeMs": 289,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-14T23:57:26.845Z",
       "httpStatus": 200,
       "responseTimeMs": 759,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-16T01:46:10.560Z",
+      "httpStatus": 200,
+      "responseTimeMs": 630,
       "reachable": true
     }
   ]
