@@ -2,12 +2,6 @@
   "slug": "huggingface",
   "entries": [
     {
-      "timestamp": "2026-09-16T10:31:27.965Z",
-      "httpStatus": 200,
-      "responseTimeMs": 64,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-17T10:41:27.340Z",
       "httpStatus": 200,
       "responseTimeMs": 26,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-16T01:45:52.532Z",
       "httpStatus": 200,
       "responseTimeMs": 18,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-16T16:30:02.582Z",
+      "httpStatus": 200,
+      "responseTimeMs": 67,
       "reachable": true
     }
   ]

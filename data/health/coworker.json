@@ -2,12 +2,6 @@
   "slug": "coworker",
   "entries": [
     {
-      "timestamp": "2026-09-16T10:33:09.996Z",
-      "httpStatus": 200,
-      "responseTimeMs": 288,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-17T10:43:04.954Z",
       "httpStatus": 200,
       "responseTimeMs": 256,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-16T01:46:53.511Z",
       "httpStatus": 200,
       "responseTimeMs": 308,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-16T16:31:05.264Z",
+      "httpStatus": 200,
+      "responseTimeMs": 91,
       "reachable": true
     }
   ]
