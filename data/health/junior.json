@@ -2,12 +2,6 @@
   "slug": "junior",
   "entries": [
     {
-      "timestamp": "2026-09-19T10:01:23.195Z",
-      "httpStatus": 200,
-      "responseTimeMs": 654,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-20T10:21:41.408Z",
       "httpStatus": 200,
       "responseTimeMs": 494,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-18T11:49:05.637Z",
       "httpStatus": 200,
       "responseTimeMs": 391,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-19T11:16:45.380Z",
+      "httpStatus": 200,
+      "responseTimeMs": 450,
       "reachable": true
     }
   ]

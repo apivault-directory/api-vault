@@ -2,12 +2,6 @@
   "slug": "upstage",
   "entries": [
     {
-      "timestamp": "2026-09-19T09:59:41.740Z",
-      "httpStatus": 200,
-      "responseTimeMs": 850,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-20T10:19:59.762Z",
       "httpStatus": 200,
       "responseTimeMs": 771,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-18T11:48:03.145Z",
       "httpStatus": 200,
       "responseTimeMs": 1029,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-19T11:15:45.524Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1127,
       "reachable": true
     }
   ]

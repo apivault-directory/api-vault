@@ -2,12 +2,6 @@
   "slug": "lemonfox",
   "entries": [
     {
-      "timestamp": "2026-09-19T09:59:22.533Z",
-      "httpStatus": 200,
-      "responseTimeMs": 302,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-20T10:19:40.641Z",
       "httpStatus": 200,
       "responseTimeMs": 370,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-18T11:47:41.142Z",
       "httpStatus": 200,
       "responseTimeMs": 295,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-19T11:15:24.908Z",
+      "httpStatus": 200,
+      "responseTimeMs": 334,
       "reachable": true
     }
   ]
