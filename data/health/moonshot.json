@@ -2,12 +2,6 @@
   "slug": "moonshot",
   "entries": [
     {
-      "timestamp": "2026-09-20T10:19:54.306Z",
-      "httpStatus": 200,
-      "responseTimeMs": 2332,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-21T11:30:40.940Z",
       "httpStatus": 200,
       "responseTimeMs": 2514,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-19T11:15:39.402Z",
       "httpStatus": 200,
       "responseTimeMs": 2877,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-20T11:25:06.945Z",
+      "httpStatus": 200,
+      "responseTimeMs": 2626,
       "reachable": true
     }
   ]
