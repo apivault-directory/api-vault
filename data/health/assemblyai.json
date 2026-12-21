@@ -2,12 +2,6 @@
   "slug": "assemblyai",
   "entries": [
     {
-      "timestamp": "2026-09-21T11:30:18.419Z",
-      "httpStatus": 200,
-      "responseTimeMs": 229,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-22T10:37:48.983Z",
       "httpStatus": 200,
       "responseTimeMs": 234,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-20T11:24:47.835Z",
       "httpStatus": 200,
       "responseTimeMs": 233,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-21T13:51:54.093Z",
+      "httpStatus": 200,
+      "responseTimeMs": 165,
       "reachable": true
     }
   ]

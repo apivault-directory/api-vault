@@ -2,12 +2,6 @@
   "slug": "playht",
   "entries": [
     {
-      "timestamp": "2026-09-21T11:30:48.593Z",
-      "httpStatus": 200,
-      "responseTimeMs": 416,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-22T10:38:14.647Z",
       "httpStatus": 200,
       "responseTimeMs": 606,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-20T11:25:14.432Z",
       "httpStatus": 401,
       "responseTimeMs": 697,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-21T13:52:26.266Z",
+      "httpStatus": 401,
+      "responseTimeMs": 557,
       "reachable": true
     }
   ]
