@@ -2,12 +2,6 @@
   "slug": "glhf",
   "entries": [
     {
-      "timestamp": "2026-09-22T10:39:03.910Z",
-      "httpStatus": null,
-      "responseTimeMs": 20002,
-      "reachable": false
-    },
-    {
       "timestamp": "2026-09-23T10:31:33.229Z",
       "httpStatus": null,
       "responseTimeMs": 20001,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-21T13:52:34.625Z",
       "httpStatus": 526,
       "responseTimeMs": 85,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-22T13:14:14.068Z",
+      "httpStatus": 526,
+      "responseTimeMs": 133,
       "reachable": true
     }
   ]

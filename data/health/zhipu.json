@@ -2,12 +2,6 @@
   "slug": "zhipu",
   "entries": [
     {
-      "timestamp": "2026-09-22T10:38:08.468Z",
-      "httpStatus": 200,
-      "responseTimeMs": 585,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-23T10:30:34.241Z",
       "httpStatus": 200,
       "responseTimeMs": 721,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-21T13:52:19.794Z",
       "httpStatus": 200,
       "responseTimeMs": 462,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-22T13:13:59.363Z",
+      "httpStatus": 200,
+      "responseTimeMs": 739,
       "reachable": true
     }
   ]
