@@ -2,12 +2,6 @@
   "slug": "neets",
   "entries": [
     {
-      "timestamp": "2026-09-23T10:30:46.184Z",
-      "httpStatus": null,
-      "responseTimeMs": 284,
-      "reachable": false
-    },
-    {
       "timestamp": "2026-09-24T10:47:30.304Z",
       "httpStatus": null,
       "responseTimeMs": 443,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-22T13:14:07.623Z",
       "httpStatus": null,
       "responseTimeMs": 200,
+      "reachable": false
+    },
+    {
+      "timestamp": "2026-12-23T12:54:58.360Z",
+      "httpStatus": null,
+      "responseTimeMs": 235,
       "reachable": false
     }
   ]
