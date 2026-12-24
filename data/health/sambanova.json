@@ -2,12 +2,6 @@
   "slug": "sambanova",
   "entries": [
     {
-      "timestamp": "2026-09-24T10:47:05.593Z",
-      "httpStatus": 200,
-      "responseTimeMs": 885,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-25T10:52:04.515Z",
       "httpStatus": 200,
       "responseTimeMs": 198,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-23T12:54:39.329Z",
       "httpStatus": 200,
       "responseTimeMs": 242,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-24T12:58:45.085Z",
+      "httpStatus": 200,
+      "responseTimeMs": 344,
       "reachable": true
     }
   ]

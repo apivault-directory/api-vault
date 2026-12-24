@@ -2,12 +2,6 @@
   "slug": "runwayml",
   "entries": [
     {
-      "timestamp": "2026-09-24T10:47:32.209Z",
-      "httpStatus": 200,
-      "responseTimeMs": 78,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-25T10:52:24.667Z",
       "httpStatus": 200,
       "responseTimeMs": 178,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-23T12:55:00.032Z",
       "httpStatus": 200,
       "responseTimeMs": 45,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-24T12:59:06.726Z",
+      "httpStatus": 200,
+      "responseTimeMs": 92,
       "reachable": true
     }
   ]

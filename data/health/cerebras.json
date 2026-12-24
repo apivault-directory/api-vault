@@ -2,12 +2,6 @@
   "slug": "cerebras",
   "entries": [
     {
-      "timestamp": "2026-09-24T10:47:04.108Z",
-      "httpStatus": 200,
-      "responseTimeMs": 220,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-25T10:52:03.716Z",
       "httpStatus": 200,
       "responseTimeMs": 115,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-23T12:54:38.486Z",
       "httpStatus": 200,
       "responseTimeMs": 166,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-24T12:58:44.140Z",
+      "httpStatus": 200,
+      "responseTimeMs": 217,
       "reachable": true
     }
   ]
