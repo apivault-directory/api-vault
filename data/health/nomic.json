@@ -2,12 +2,6 @@
   "slug": "nomic",
   "entries": [
     {
-      "timestamp": "2026-09-26T10:32:47.598Z",
-      "httpStatus": 200,
-      "responseTimeMs": 133,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-27T11:04:39.974Z",
       "httpStatus": 200,
       "responseTimeMs": 106,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-25T12:52:13.296Z",
       "httpStatus": 200,
       "responseTimeMs": 207,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-26T12:09:52.860Z",
+      "httpStatus": 200,
+      "responseTimeMs": 166,
       "reachable": true
     }
   ]
