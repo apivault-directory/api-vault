@@ -2,12 +2,6 @@
   "slug": "tavily",
   "entries": [
     {
-      "timestamp": "2026-09-28T12:25:31.943Z",
-      "httpStatus": 200,
-      "responseTimeMs": 178,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-29T11:51:02.158Z",
       "httpStatus": 200,
       "responseTimeMs": 210,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-27T12:23:55.464Z",
       "httpStatus": 200,
       "responseTimeMs": 157,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-28T15:10:51.216Z",
+      "httpStatus": 200,
+      "responseTimeMs": 173,
       "reachable": true
     }
   ]
