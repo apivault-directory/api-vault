@@ -2,12 +2,6 @@
   "slug": "cohere",
   "entries": [
     {
-      "timestamp": "2026-09-29T11:50:36.313Z",
-      "httpStatus": 200,
-      "responseTimeMs": 142,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-30T11:37:21.131Z",
       "httpStatus": 200,
       "responseTimeMs": 165,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-28T15:10:24.188Z",
       "httpStatus": 200,
       "responseTimeMs": 333,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-29T14:16:21.527Z",
+      "httpStatus": 200,
+      "responseTimeMs": 157,
       "reachable": true
     }
   ]

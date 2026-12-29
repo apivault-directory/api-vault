@@ -2,12 +2,6 @@
   "slug": "baidu-wenxin",
   "entries": [
     {
-      "timestamp": "2026-09-29T11:52:04.775Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1848,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-30T11:39:02.958Z",
       "httpStatus": 200,
       "responseTimeMs": 3094,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-28T15:11:10.274Z",
       "httpStatus": 200,
       "responseTimeMs": 2771,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-29T14:17:06.763Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1793,
       "reachable": true
     }
   ]

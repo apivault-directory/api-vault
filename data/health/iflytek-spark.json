@@ -2,12 +2,6 @@
   "slug": "iflytek-spark",
   "entries": [
     {
-      "timestamp": "2026-09-29T11:52:14.532Z",
-      "httpStatus": 200,
-      "responseTimeMs": 1883,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-30T11:39:15.737Z",
       "httpStatus": 200,
       "responseTimeMs": 1694,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-28T15:11:21.582Z",
       "httpStatus": 200,
       "responseTimeMs": 1346,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-29T14:17:21.121Z",
+      "httpStatus": 200,
+      "responseTimeMs": 1964,
       "reachable": true
     }
   ]

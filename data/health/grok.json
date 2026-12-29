@@ -2,12 +2,6 @@
   "slug": "grok",
   "entries": [
     {
-      "timestamp": "2026-09-29T11:52:08.243Z",
-      "httpStatus": 200,
-      "responseTimeMs": 119,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-09-30T11:39:07.782Z",
       "httpStatus": 200,
       "responseTimeMs": 220,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-28T15:11:13.730Z",
       "httpStatus": 200,
       "responseTimeMs": 322,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-29T14:17:10.628Z",
+      "httpStatus": 200,
+      "responseTimeMs": 146,
       "reachable": true
     }
   ]
