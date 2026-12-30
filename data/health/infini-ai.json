@@ -2,12 +2,6 @@
   "slug": "infini-ai",
   "entries": [
     {
-      "timestamp": "2026-09-30T11:39:06.961Z",
-      "httpStatus": 403,
-      "responseTimeMs": 3403,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-10-01T12:07:43.589Z",
       "httpStatus": 403,
       "responseTimeMs": 2280,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-29T14:17:09.881Z",
       "httpStatus": 403,
       "responseTimeMs": 2518,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-30T13:27:21.257Z",
+      "httpStatus": 403,
+      "responseTimeMs": 1418,
       "reachable": true
     }
   ]
