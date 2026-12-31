@@ -2,12 +2,6 @@
   "slug": "gemini",
   "entries": [
     {
-      "timestamp": "2026-10-01T12:06:15.210Z",
-      "httpStatus": 200,
-      "responseTimeMs": 381,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-10-02T11:37:18.433Z",
       "httpStatus": 200,
       "responseTimeMs": 347,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-30T13:26:31.883Z",
       "httpStatus": 200,
       "responseTimeMs": 380,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-31T13:41:46.798Z",
+      "httpStatus": 200,
+      "responseTimeMs": 307,
       "reachable": true
     }
   ]

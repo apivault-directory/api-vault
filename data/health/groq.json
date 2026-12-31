@@ -2,12 +2,6 @@
   "slug": "groq",
   "entries": [
     {
-      "timestamp": "2026-10-01T12:05:58.236Z",
-      "httpStatus": 200,
-      "responseTimeMs": 254,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-10-02T11:37:00.474Z",
       "httpStatus": 200,
       "responseTimeMs": 259,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-30T13:26:14.708Z",
       "httpStatus": 200,
       "responseTimeMs": 153,
+      "reachable": true
+    },
+    {
+      "timestamp": "2026-12-31T13:41:30.498Z",
+      "httpStatus": 200,
+      "responseTimeMs": 303,
       "reachable": true
     }
   ]

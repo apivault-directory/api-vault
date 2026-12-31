@@ -2,12 +2,6 @@
   "slug": "baichuan",
   "entries": [
     {
-      "timestamp": "2026-10-01T12:07:54.825Z",
-      "httpStatus": null,
-      "responseTimeMs": 504,
-      "reachable": false
-    },
-    {
       "timestamp": "2026-10-02T11:38:55.670Z",
       "httpStatus": 200,
       "responseTimeMs": 1851,
@@ -540,6 +534,12 @@
       "httpStatus": 200,
       "responseTimeMs": 1940,
       "reachable": true
+    },
+    {
+      "timestamp": "2026-12-31T13:42:47.396Z",
+      "httpStatus": null,
+      "responseTimeMs": 505,
+      "reachable": false
     }
   ]
 }
