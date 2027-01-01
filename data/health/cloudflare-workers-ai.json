@@ -2,12 +2,6 @@
   "slug": "cloudflare-workers-ai",
   "entries": [
     {
-      "timestamp": "2026-10-02T11:37:20.762Z",
-      "httpStatus": 200,
-      "responseTimeMs": 68,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-10-03T10:50:59.898Z",
       "httpStatus": 200,
       "responseTimeMs": 68,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-31T13:41:49.438Z",
       "httpStatus": 200,
       "responseTimeMs": 86,
+      "reachable": true
+    },
+    {
+      "timestamp": "2027-01-01T14:13:20.022Z",
+      "httpStatus": 200,
+      "responseTimeMs": 38,
       "reachable": true
     }
   ]

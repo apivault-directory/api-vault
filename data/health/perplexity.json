@@ -2,12 +2,6 @@
   "slug": "perplexity",
   "entries": [
     {
-      "timestamp": "2026-10-02T11:37:13.692Z",
-      "httpStatus": 200,
-      "responseTimeMs": 261,
-      "reachable": true
-    },
-    {
       "timestamp": "2026-10-03T10:50:52.862Z",
       "httpStatus": 200,
       "responseTimeMs": 269,
@@ -539,6 +533,12 @@
       "timestamp": "2026-12-31T13:41:42.894Z",
       "httpStatus": 200,
       "responseTimeMs": 262,
+      "reachable": true
+    },
+    {
+      "timestamp": "2027-01-01T14:13:13.645Z",
+      "httpStatus": 200,
+      "responseTimeMs": 490,
       "reachable": true
     }
   ]
